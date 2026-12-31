@@ -2,13 +2,13 @@
 
 The ADTi 45MAX V2 is ADTi's third-generation 45 MP full-frame mapping camera module. It uses a Sony IMX366 back-illuminated sensor with drive-control circuitry and image-processing algorithms, a customized mechanical global inter-mirror shutter, and fixed-focus surveying lenses. The SDK control protocol can be opened to users.
 
-Direct geotagging with a Pixhawk flight controller requires the separate ADTi POS&CTRL unit (not built into the 45MAX V2); the camera itself provides a multi-interface hot-shoe output for PPK. Do not assume real-time EXIF position without the POS&CTRL unit.
+The camera provides a multi-interface hot-shoe output for PPK, and connects directly to the flight controller by serial port for MAVLink control and triggering. Parameters can be set directly in QGroundControl.
 
 ## Highlights
 
 - **Imaging** — Sony IMX366 full-frame back-illuminated CMOS, 44.7 effective MP, 8192 × 5460 JPEG stills, MP4 video; Socionext Milbeaut image processor.
 - **Lenses** — Non-interchangeable manual fixed-focus options at 35 mm and 50 mm, fixed f/5.6, focusing range 50 m to infinity.
-- **Geotagging** — Built-in multi-interface hot-shoe output for PPK. Direct geotagging with Pixhawk requires the ADTi POS&CTRL unit, purchased separately; it is not built in.
+- **Geotagging** — Built-in multi-interface hot-shoe output for PPK. MAVLink control and triggering via direct serial connection to the flight controller.
 - **Video** — Ethernet port for live video stream; HDMI HD video output.
 - **Integration** — Full aluminum structure, 67 × 59 × 96 mm, 270 g with lens, 12–28 V DC input.
 
